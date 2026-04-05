@@ -1,0 +1,14 @@
+# Environments
+.env
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+
+# (Optional) Ignore the model if it's too large for GitHub (>100MB)
+*.pkl

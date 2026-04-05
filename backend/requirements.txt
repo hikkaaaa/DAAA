@@ -1,0 +1,9 @@
+pandas
+fastapi
+joblib
+pydantic
+openai
+python-dotenv
+uvicorn
+xgboost
+scikit-learn
